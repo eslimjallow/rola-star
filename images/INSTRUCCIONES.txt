@@ -1,0 +1,31 @@
+==========================================
+CÓMO AGREGAR TU LOGO
+==========================================
+
+PASO 1: Guarda tu imagen de logo en esta carpeta
+   - Nombre del archivo: logo.png
+   - O también puedes usar: logo.jpg o logo.svg
+
+PASO 2: Ubicación exacta:
+   C:\Users\eslim\rola star\images\logo.png
+
+PASO 3: Formatos soportados:
+   ✓ PNG (recomendado - mejor calidad)
+   ✓ JPG
+   ✓ SVG (escalable)
+
+PASO 4: Tamaño recomendado:
+   - Ancho: 150-200px
+   - Alto: 50-60px
+   - O cualquier proporción similar
+
+PASO 5: Una vez que guardes el archivo:
+   - Recarga la página en tu navegador
+   - El logo aparecerá automáticamente
+   - El cuadro placeholder desaparecerá
+
+==========================================
+NOTA: Si no ves tu logo después de guardarlo,
+recarga la página con Ctrl + F5
+==========================================
+
