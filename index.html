@@ -14,7 +14,7 @@
         <div class="container">
             <div class="nav-wrapper">
                 <div class="logo-container">
-                    <a href="index.html" class="logo-link">
+                    <a href="#home" class="logo-link">
                         <div class="logo-placeholder" id="logoPlaceholder">
                             <span class="logo-placeholder-icon">📷</span>
                             <span class="logo-placeholder-text">Logo</span>
@@ -30,29 +30,29 @@
                     <span></span>
                 </button>
                 <ul class="nav-menu">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="testimonials.html">Testimonials</a></li>
-                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero">
+    <section id="home" class="hero">
         <div class="hero-background-image"></div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <h1>Let's Transform Your Home Together</h1>
             <p>Expert Interior & Exterior Painting, Wall Screening, and Quality Finishes in Nuimi and Serekunda</p>
-            <a href="contact.html" class="cta-button">Get a Free Quote</a>
+            <a href="#contact" class="cta-button">Get a Free Quote</a>
         </div>
     </section>
 
     <!-- Our Services Snapshot -->
-    <section class="services-snapshot">
+    <section id="services" class="services-snapshot">
         <div class="container">
             <h2>Our Services</h2>
             <div class="services-grid">
@@ -82,8 +82,85 @@
                     <p>Professional installation and repair of tiles for all surfaces</p>
                 </div>
             </div>
-            <div class="services-cta">
-                <a href="services.html" class="btn-secondary">View All Services</a>
+        </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="services-detail">
+        <div class="container">
+            <div class="service-detail-card">
+                <div class="service-detail-icon">🎨</div>
+                <div class="service-detail-content">
+                    <h2>Wall Painting</h2>
+                    <p>Transform your space with our professional painting services. We specialize in both interior and exterior painting for residential and commercial properties. Our team uses high-quality paints and techniques to ensure a flawless finish that lasts.</p>
+                    <ul class="service-features">
+                        <li>Interior painting</li>
+                        <li>Exterior painting</li>
+                        <li>Color consultation</li>
+                        <li>Surface preparation</li>
+                        <li>Priming and finishing</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-detail-card">
+                <div class="service-detail-icon">✨</div>
+                <div class="service-detail-content">
+                    <h2>Wall Screening (Stenciling/Design)</h2>
+                    <p>Add unique character to your walls with our creative wall texture and design services. We offer custom stenciling and decorative finishes that make your space stand out.</p>
+                    <ul class="service-features">
+                        <li>Custom stenciling</li>
+                        <li>Wall texture design</li>
+                        <li>Decorative finishes</li>
+                        <li>Pattern application</li>
+                        <li>Creative wall treatments</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-detail-card">
+                <div class="service-detail-icon">🔧</div>
+                <div class="service-detail-content">
+                    <h2>Plumbing Services</h2>
+                    <p>Keep your plumbing systems running smoothly with our expert installation, repair, and maintenance services. From minor fixes to major installations, we handle it all.</p>
+                    <ul class="service-features">
+                        <li>Plumbing installation</li>
+                        <li>Leak repairs</li>
+                        <li>Drain cleaning</li>
+                        <li>Fixture installation</li>
+                        <li>Emergency plumbing services</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-detail-card">
+                <div class="service-detail-icon">🧹</div>
+                <div class="service-detail-content">
+                    <h2>Home Cleaning Services</h2>
+                    <p>Maintain a spotless home with our comprehensive cleaning services. We offer post-construction cleanup, deep cleaning, and regular residential cleaning to keep your space pristine.</p>
+                    <ul class="service-features">
+                        <li>Post-construction cleanup</li>
+                        <li>Deep cleaning</li>
+                        <li>Regular residential cleaning</li>
+                        <li>Window cleaning</li>
+                        <li>Move-in/move-out cleaning</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="service-detail-card">
+                <div class="service-detail-icon">🔲</div>
+                <div class="service-detail-content">
+                    <h2>Wall and Floor Tiling</h2>
+                    <p>Enhance your floors and walls with professional tile installation and repair services. We work with all types of tiles and ensure precise installation for a beautiful, durable finish.</p>
+                    <ul class="service-features">
+                        <li>Floor tile installation</li>
+                        <li>Wall tile installation</li>
+                        <li>Tile repair and replacement</li>
+                        <li>Grouting and sealing</li>
+                        <li>Bathroom and kitchen tiling</li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>
@@ -117,17 +194,286 @@
         </div>
     </section>
 
-    <!-- Featured Testimonial -->
-    <section class="featured-testimonial">
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
         <div class="container">
-            <h2>What Our Customers Say</h2>
-            <div class="testimonial-card">
-                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
-                <p class="testimonial-text">"ROLA STAR PAINTING PLUS did an amazing job on our living room. The finish is flawless, and they were very professional and tidy. Highly recommend them for any painting work in Nuimi."</p>
-                <p class="testimonial-author">— Musa J. (Nuimi)</p>
+            <div class="page-header" style="padding: 2rem 0 1rem;">
+                <h1>Our Painting Gallery</h1>
+                <p>Browse through our completed painting projects</p>
             </div>
-            <div class="testimonial-cta">
-                <a href="testimonials.html" class="btn-secondary">Read More Testimonials</a>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-2.jpg" alt="Painting Project 2" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-3.jpg" alt="Painting Project 3" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-4.jpg" alt="Painting Project 4" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-5.jpg" alt="Painting Project 5" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-6.jpg" alt="Painting Project 6" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-7.jpg" alt="Painting Project 7" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-8.jpg" alt="Painting Project 8" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-9.jpg" alt="Painting Project 9" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-10.jpg" alt="Painting Project 10" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-11.jpg" alt="Painting Project 11" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-12.jpg" alt="Painting Project 12" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-14.jpg" alt="Painting Project 14" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-15.jpg" alt="Painting Project 15" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-16.jpg" alt="Painting Project 16" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-17.jpg" alt="Painting Project 17" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-18.jpg" alt="Painting Project 18" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/painting-19.jpg" alt="Painting Project 19" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/WhatsApp Image 2025-11-24 at 14.29.01_59c02e44.jpg" alt="Painting Project" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="painting">
+                    <img src="images/WhatsApp Image 2025-11-24 at 14.29.05_16f04047.jpg" alt="Painting Project" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <span class="gallery-category">Painting</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+        <button class="lightbox-next" aria-label="Next image">&#8250;</button>
+        <div class="lightbox-content">
+            <!-- Real images will be inserted here by JavaScript -->
+            <div class="lightbox-image-placeholder" id="lightbox-placeholder">
+                <span id="lightbox-emoji"></span>
+                <p id="lightbox-title"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="page-header" style="padding: 2rem 0 1rem;">
+                <h1>Customer Testimonials</h1>
+                <p>Hear what our satisfied customers have to say</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card-full">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <div class="testimonial-service-badge">Painting</div>
+                    <p class="testimonial-text">"ROLA STAR PAINTING PLUS did an amazing job on our living room. The finish is flawless, and they were very professional and tidy. Highly recommend them for any painting work in Barra."</p>
+                    <div class="testimonial-author-info">
+                        <p class="testimonial-author">Wagan Faye</p>
+                        <p class="testimonial-location">Barra</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card-full">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <div class="testimonial-service-badge">Painting</div>
+                    <p class="testimonial-text">"We hired ROLA STAR PAINTING PLUS for our entire house painting project. They painted our bedrooms, kitchen, and exterior walls. The team was skilled, efficient, and very professional. The colors look fantastic and the finish is perfect!"</p>
+                    <div class="testimonial-author-info">
+                        <p class="testimonial-author">Samba Joof</p>
+                        <p class="testimonial-location">Banjul</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card-full">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <div class="testimonial-service-badge">Painting</div>
+                    <p class="testimonial-text">"A truly reliable painting company! We used them for exterior wall painting and some interior touch-ups. Great service, fair price, and excellent communication throughout. The paint job has transformed our home completely!"</p>
+                    <div class="testimonial-author-info">
+                        <p class="testimonial-author">Ansumana</p>
+                        <p class="testimonial-location">Serekunda</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-card-full">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <div class="testimonial-service-badge">Painting</div>
+                    <p class="testimonial-text">"Excellent service from start to finish! ROLA STAR PAINTING PLUS transformed our home with their professional painting work. The attention to detail and quality of work is outstanding. Very satisfied with the results!"</p>
+                    <div class="testimonial-author-info">
+                        <p class="testimonial-author">Eres</p>
+                        <p class="testimonial-location">Serekunda</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="page-header" style="padding: 2rem 0 1rem;">
+                <h1>Contact Us</h1>
+                <p>Get in touch for a free quote or any inquiries</p>
+            </div>
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send Us a Message</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Inquiry</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="wall-painting">Wall Painting</option>
+                                <option value="wall-screening">Wall Screening</option>
+                                <option value="plumbing">Plumbing Services</option>
+                                <option value="cleaning">Home Cleaning</option>
+                                <option value="tiling">Wall & Floor Tiling</option>
+                                <option value="multiple">Multiple Services</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+
+                <!-- Contact Details -->
+                <div class="contact-details-container">
+                    <h2>Contact Information</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-info">
+                                <h3>Phone</h3>
+                                <p><a href="tel:+2203043431">+220 3043431</a></p>
+                                <p><a href="tel:+2206409217">+220 6409217</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-info">
+                                <h3>Email</h3>
+                                <p><a href="mailto:rolastar40@gmail.com">rolastar40@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-info">
+                                <h3>WhatsApp</h3>
+                                <a href="https://wa.me/2203043431" target="_blank" class="whatsapp-button">
+                                    <span>💬</span> Click to Chat on WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-info">
+                                <h3>Service Area</h3>
+                                <p>Nuimi and Serekunda surrounding areas</p>
+                                <p>The Gambia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="service-area-note">
+                        <h3>Our Service Area</h3>
+                        <p>We proudly serve Nuimi and Serekunda and the surrounding areas in The Gambia. Contact us to see if we can service your location!</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -143,11 +489,11 @@
                 <div class="footer-section">
                     <h4>Quick Links</h4>
                     <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="services.html">Services</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                        <li><a href="testimonials.html">Testimonials</a></li>
-                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
@@ -164,6 +510,7 @@
     </footer>
 
     <script src="scripts/main.js"></script>
+    <script src="scripts/gallery.js"></script>
+    <script src="scripts/contact.js"></script>
 </body>
 </html>
-
